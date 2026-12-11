@@ -1,6 +1,6 @@
 # Pair C review of Pair A's cost calculation
 
-Reviewer: Codex, assisting Pair C. The student who verifies this calculation should add their name before hand-in.
+Reviewer: Haoyu Song (Pair C).
 
 Reviewed item: `1 gpt-oss-20b alone` in `td3/configuration-table-day.csv` (line 2). I recalculated it independently from the 20 `openai/gpt-oss-20b` calls in `td1/traces-td1.csv` and the exact-model price row in `td3/day-prices.csv` (line 3, dated 2026-12-02).
 
