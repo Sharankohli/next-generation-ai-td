@@ -2,7 +2,7 @@
 
 Session of 11 December 2026. Assignment: [enonce-td3-en.md](enonce-td3-en.md) ([html](enonce-td3-en.html), [pdf](enonce-td3-en.pdf)). Main index: [../README.md](../README.md).
 
-Work to come. It builds on the TD 1 traces and references in [../td1](../td1), and on the vote and the routing rule from [../td2](../td2). The report will be `reports/td3.md` in this folder.
+The session report `reports/td3.md` (in this folder) is still to be written before the Sunday deadline. TD 3 builds on the TD 1 traces and references in [../td1](../td1), and on the vote and the routing rule from [../td2](../td2).
 
 ## Step 1 (TD 3): files and command
 
@@ -11,6 +11,10 @@ Work to come. It builds on the TD 1 traces and references in [../td1](../td1), a
 - Rebuild both, from the root of the repository: `python3 -I td3/config_table_day.py`
 - Pair C analysis and reproducible figures: `analysis.md`; run `python3 td3/analysis.py` from the root. The third slide's figure-by-figure evidence is in `slide3-sources.md`.
 - Pair C's cross-review of Pair A's 20B cost line: `review-C-of-A.md`.
+- Decision (Step 2): `decision.md` and `decision-table.csv`; rebuild with `python3 -I td3/decision_costs.py`. Slides: `TD3-Presentation-finale.pptx`.
+- Modified case (Step 5): `modified-case.md`, `modified-case-table.csv`, `modified-decision-table.csv`.
+- Figures linked to evidence (Step 6): `slide3-sources.md`.
+- Cross-reviews: `review-C-of-A.md`, `review-C-of-A-sharan.md`, `review-C-of-B.md`, `review-B-of-C.md`.
 
 ## One call by hand
 
