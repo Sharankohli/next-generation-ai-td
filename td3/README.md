@@ -2,7 +2,7 @@
 
 Session of 11 December 2026. Assignment: [enonce-td3-en.md](enonce-td3-en.md) ([html](enonce-td3-en.html), [pdf](enonce-td3-en.pdf)). Main index: [../README.md](../README.md).
 
-The session report `reports/td3.md` (in this folder) is still to be written before the Sunday deadline. TD 3 builds on the TD 1 traces and references in [../td1](../td1), and on the vote and the routing rule from [../td2](../td2).
+Session report: [reports/td3.md](reports/td3.md). TD 3 builds on the TD 1 traces and references in [../td1](../td1), and on the vote and the routing rule from [../td2](../td2).
 
 ## Step 1 (TD 3): files and command
 
