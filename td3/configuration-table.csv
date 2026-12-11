@@ -1,0 +1,8 @@
+configuration,calls_incl_retries,input_tokens,output_tokens,api_equivalent_usd,coverage_costed_calls,known_subtotal_usd,real_spend,correct,wrong,abstained
+Single: gpt-oss-120b (A),20,12814,4848,0.0048309,20/20,0.0048309,N/A until dated free-plan proof is added (cost_native is empty in the traces),20,0,0
+Single: gpt-oss-20b (B),20,12814,4771,0.0023924,20/20,0.0023924,N/A until dated free-plan proof is added (cost_native is empty in the traces),18,2,0
+Single: qwen3.8-27b (D),23,11305,2434,0.0187800,23/23,0.0187800,N/A until dated free-plan proof is added (cost_native is empty in the traces),15,3,2
+"2-of-3 TD2 panel (A, C, D)",63,35313,9835,N/A,43/63,0.0236109,N/A until dated free-plan proof is added (cost_native is empty in the traces),17,0,3
+"2-of-3 priced variant (A, B, D)",63,36933,12053,0.0260032,63/63,0.0260032,N/A until dated free-plan proof is added (cost_native is empty in the traces),20,0,0
+"3-of-5 (A, B, C, D, E)",103,59985,19355,N/A,63/103,0.0260032,N/A until dated free-plan proof is added (cost_native is empty in the traces),15,0,5
+Routing rule (Pair C),20,12814,4460,0.0042059,20/20,0.0042059,N/A until dated free-plan proof is added (cost_native is empty in the traces),20,0,0
