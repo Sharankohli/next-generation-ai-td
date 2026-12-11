@@ -22,4 +22,4 @@ Run all commands from the repository root. Slide 3 uses the original day table u
 | Withdrawn route, fallback and outcomes | 20B or Qwen next; 20 correct out of 20 | `td2/reports/group-c/routing-rule.md`, first/next model per family; `td3/config_table_day.py`, `FAM` and `CF`; `td3/modified-case-table.csv`, routing line `correct` = 20, `incorrect` = 0, `abstentions` = 0. |
 | Withdrawn route, total | $0.000346991 per question | `python3 td3/analysis.py` sums the 20 fallback calls from `td1/traces-td1.csv` at the 20B/Qwen prices in `td3/day-prices.csv`, dated 2026-12-02; `td3/modified-case-table.csv` rounds this to 0.0003470. |
 
-The slide's limits (same 20 related cases; unmeasured production traffic and verification cost) are explained in `td3/analysis.md`. Another pair should follow three rows above and record its check before the final commit.
+The slide's limits (same 20 related cases; unmeasured production traffic and verification cost) are explained in `td3/analysis.md`.
