@@ -1,6 +1,7 @@
-# TD3 cross-review of Pair B by Pair A
+# TD3 cross-review of Pair B by Pair C
 
-- **Reviewing pair**: A Sharan Raj Janakiraman
+- **Reviewing pair**: C
+- **Reviewer**: Sharan Raj Janakiraman
 - **Reviewed pair**: B (Step 2: outcomes, decision, three slides)
 - **Reviewed commit**: `59ac2c5` (origin/main, 11/12/2026 15:00)
 - **Files reviewed**: `td3/decision.md`, `td3/decision-table.csv`, `td3/TD3-Presentation-finale.pptx` (slides and notes)
@@ -62,7 +63,7 @@ This makes "routing is cheapest" hold across all five priced or bounded lines, n
 
 ## Fixes
 
-Applied by Pair A in the post-review commit:
+Applied by the reviewer (Pair C) in the post-review commit:
 - F1: added `td3/decision_costs.py`. It rebuilds `decision-table.csv` from the raw traces. Its output equals Pair B's previous figures on every count and cost.
 - F2 and F5: rewrote `td3/decision.md` with the use case, the origin of the $200 and $2, an explicit recommendation and check, "x of 20" frequencies, and the caveat that routing was built on these 20 questions and is close to 120B alone.
 - F3: the evidence text of actual spend is now specific to each row.
