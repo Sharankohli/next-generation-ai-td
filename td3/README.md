@@ -10,6 +10,7 @@ Work to come. It builds on the TD 1 traces and references in [../td1](../td1), a
 - First table (prices of 02/12/2026): `configuration-table-day.csv`. Modified case (gpt-oss-120b withdrawn): `modified-case-table.csv`.
 - Rebuild both, from the root of the repository: `python3 -I td3/config_table_day.py`
 - Pair C analysis and reproducible figures: `analysis.md`; run `python3 td3/analysis.py` from the root. The third slide's figure-by-figure evidence is in `slide3-sources.md`.
+- Pair C's cross-review of Pair A's 20B cost line: `review-C-of-A.md`.
 
 ## One call by hand
 
