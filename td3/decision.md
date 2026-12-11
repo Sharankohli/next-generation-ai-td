@@ -1,0 +1,5 @@
+# Customer portal decision
+
+Publish revenue only when an independently maintained read-only SQL query gives the same amount in cents. Apply this check to the first model and every fallback. Withhold an unverified figure and refer it for manual resolution. Use the customer scenario from Lecture 3 slide 31: $200 for an error (complaint, refund or loss of trust), $2 for an abstention (manual handling). These illustrative business costs are assumptions.
+
+Run `python td3/decision_costs.py` from the repository root. In decision-table.csv, total_per_question = API equivalent / 20 + incorrect / 20 × $200 + abstentions / 20 × $2, before verification. Among the fully priced configurations, routing gives the lowest total ($0.0003398625), followed by 120B ($0.000383535) and 20B ($20.000194797). For the day model, TD2 quorum and day quorum the API total is unknown. Their respective penalties per question are $20, $0.30 and $0. A replay creates no new bill today. A 0 native charge for the day model comes from its stored trace.
